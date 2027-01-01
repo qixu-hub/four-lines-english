@@ -1,7 +1,9 @@
 // 离线支持：程序和课文优先用最新的，断网时用缓存；声音和图片看过一次就留在本地
-const APP = 'app-v1', MEDIA = 'media-v2';
+const APP = 'four-lines-app-v1', MEDIA = 'four-lines-media-v2';
+// 同一域名下可能还有别的网站，只清理自己的旧缓存
+const old = (k) => (k.startsWith('four-lines-') && k !== APP && k !== MEDIA) || (location.hostname === 'localhost' && /^(app|media)-v\d$/.test(k));
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(APP).then((c) => c.addAll(['./', 'assets/app.css', 'js/main.js'])).then(() => self.skipWaiting())); });
-self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== APP && k !== MEDIA).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
+self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter(old).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', (e) => {
   const u = new URL(e.request.url);
   if (e.request.method !== 'GET' || u.origin !== location.origin) return;
