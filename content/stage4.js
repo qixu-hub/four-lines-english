@@ -1,0 +1,173 @@
+// 阶段 4：B2 雅思地基。这一阶段每课练一项考试会用到的底层能力
+export default [
+  {
+    id: 's4-01', t: '长句不可怕：先找主干', en: 'Find the main verb', goal: '三步拆开雅思阅读里的长句', min: 15,
+    say: ['The idea that sleep improves memory is widely accepted.|睡眠能改善记忆这一观点已被广泛接受。', 'People living near busy roads often sleep badly.|住在繁忙马路附近的人常常睡不好。', 'What surprised researchers was the speed of the change.|让研究者惊讶的是变化之快。'],
+    talk: { scene: '自习室，同学卡在一个长句上。', lines: [
+      "A|I've read this sentence four times and I still don't get it.|这句话我读了四遍还是没懂。", "B|Let's find the main verb first. What is the sentence really about?|我们先找主要动词。这句到底在讲什么？", "A|Um, the houses? 'The houses that were built near the river after the war…'|嗯，房子？「战后在河边建的那些房子……」", "B|Right. Now skip everything until the next verb.|对。现在跳过中间，直到下一个动词。", "A|'…are now among the most expensive in the city.' Oh! The houses are expensive.|「……如今是全市最贵的。」哦！房子很贵。", "B|Exactly. The rest is just extra detail.|没错，其余都只是补充细节。"] },
+    gram: { t: '拆长句三步', p: ['第一步：找真正的谓语动词。that / which / who 后面的动词先不算。', '第二步：往前找主语的核心名词，一般是第一个名词。', '第三步：把从句、介词短语、ing / ed 短语用括号括起来，只读主干。', '例：The houses (that were built near the river after the war) are now among the most expensive (in the city).', 'ing 短语表主动（people living there），ed 短语表被动（houses built there）。'],
+      ex: ['Children raised with pets tend to be more active.|和宠物一起长大的孩子往往更好动。', 'The method used in this study is simple.|这项研究使用的方法很简单。'], warn: '不要从第一个词逐字翻译。中文修饰在前，英语修饰在后，逐字译一定会乱。' },
+    words: ['researcher', 'method', 'accept', 'widely', 'improve', 'memory', 'tend', 'active', 'surprise', 'sentence', 'structure'],
+    quiz: [
+      ['choose', 'The man standing by the two old cars is my uncle. 主语核心是：', ['man', 'cars', 'uncle'], 0, 'standing by… 是修饰，谓语是 is。'],
+      ['choose', 'Students who sleep well get better marks. 谓语动词是：', ['sleep', 'get', 'who'], 1, 'sleep 在 who 从句里。'],
+      ['fill', 'The bridge ___ in 1890 is still used today. (build)', 'built', '桥是「被建」，用过去分词。'],
+      ['choose', 'The report published last week shows a fall in crime. 主干是：', ['The report shows a fall.', 'Last week shows crime.', 'The report published a fall.'], 0, 'published last week 是修饰。'],
+      ['order', 'People living near busy roads often sleep badly.', '住在繁忙马路附近的人常常睡不好。'],
+    ],
+    speak: '大声读「say」里的三个长句，在括号处停顿，主干读重。',
+  },
+  {
+    id: 's4-02', t: '同义替换：雅思的核心', en: 'Say it another way', goal: '看出换了说法的同一个意思，自己也会换', min: 15,
+    say: ['Many people find it hard to save money.|很多人觉得很难存钱。', 'A large number of people struggle to save money.|大量的人难以存下钱。', 'The cost of housing has risen dramatically.|住房成本急剧上升。', 'Homes have become far more expensive.|房子变得贵多了。'],
+    talk: { scene: '老师讲解一道做错的阅读题。', lines: [
+      "A|I couldn't find the answer. The word 'children' isn't in the text.|我找不到答案，文章里没有「children」这个词。", "B|Of course not. Look for words with the same meaning.|当然没有。要找意思相同的词。", "A|Oh, here it says 'youngsters'.|哦，这里写的是「youngsters」。", "B|Good. And the question says 'harmful'. What does the text say?|很好。题目说「harmful」，文章怎么说？", "A|'Has a negative effect on their health.' That's the same idea!|「对健康有负面影响」。是一个意思！", 'B|Now you see it. IELTS tests meaning, not matching words.|现在你明白了。雅思考的是意思，不是找相同的词。'] },
+    gram: { t: '四种替换方法', p: ['换词：important → essential；children → youngsters；harmful → damaging。', '换词性：people consume more → the consumption of … has increased。', '换结构：主动变被动；because → due to。', '换角度：not many → few；cheap → affordable；failed → did not succeed。', '不用每个词都换。专有名词、数字、没有替代的术语保留原词。'],
+      ex: ['The factory was forced to close.|工厂被迫关闭。', 'The plant had no choice but to shut down.|该厂别无选择，只能关闭。'], warn: '硬换生僻词会扣分。换完不确定是否自然，就用原词。' },
+    words: ['essential', 'harmful', 'affordable', 'struggle', 'dramatically', 'effect', 'negative', 'consume', 'youngster', 'replace', 'similar'],
+    quiz: [
+      ['choose', '和 rapidly 意思最近的是：', ['quickly', 'rarely', 'slowly'], 0, 'rapidly = quickly。'],
+      ['choose', '和 due to 一样的是：', ['in spite of', 'because of', 'such as'], 1, 'due to + 名词，表原因。'],
+      ['choose', 'Few students passed. 等于：', ['Some students passed.', 'Not many students passed.', 'A few students failed.'], 1, 'few 表否定：没几个。'],
+      ['fill', 'The ___ of water has increased. (consume)', 'consumption', '动词变名词。'],
+      ['choose', '哪个改写没有改变意思？原句：The museum is free.', ['The museum is empty.', 'There is no charge to enter the museum.', 'The museum has free time.'], 1, 'free = no charge。'],
+    ],
+    speak: '把「Many young people like living in big cities.」换三种说法说出来。',
+  },
+  {
+    id: 's4-03', t: '名词化：写得更正式', en: 'Turn verbs into nouns', goal: '把口语句改成学术句', min: 13,
+    say: ['The city grew quickly, and this caused problems.|城市发展很快，这带来了问题。', 'The rapid growth of the city caused problems.|城市的快速发展带来了问题。', 'There has been a reduction in the use of plastic.|塑料的使用有所减少。', 'The introduction of the law led to protests.|该法律的出台引发了抗议。'],
+    talk: { scene: '写作小组互相改作文。', lines: [
+      "A|My teacher says my essay sounds too informal.|老师说我的作文太口语化了。", "B|Let me see. 'People use cars a lot and the air gets dirty.'|我看看。「People use cars a lot and the air gets dirty.」", 'A|How can I make it better?|怎么改更好？', "B|Turn the verbs into nouns. 'Heavy car use contributes to air pollution.'|把动词变成名词：「Heavy car use contributes to air pollution.」", 'A|Wow, it is shorter too.|哇，还更短了。', "B|But don't do it in every sentence, or it gets hard to read.|但别每句都这么写，不然很难读。"] },
+    gram: { t: '动词、形容词变名词', p: ['-tion / -sion：educate → education, decide → decision。', '-ment：develop → development, improve → improvement。', '-ance / -ence：perform → performance, differ → difference。', '-ity / -ness：able → ability, happy → happiness。', '变成名词后，原来的副词要变形容词：grew rapidly → rapid growth。'],
+      ex: ['He failed, and it surprised us.|他失败了，这让我们惊讶。', 'His failure surprised us.|他的失败让我们惊讶。'], warn: '口语里不要过度名词化。Speaking 考试说 The city grew fast 比 the rapid growth of the city 更自然。' },
+    words: ['growth', 'development', 'reduction', 'pollution', 'education', 'contribute', 'introduction', 'performance', 'ability', 'improvement', 'formal'],
+    quiz: [
+      ['fill', 'The ___ of the new road took two years. (construct)', 'construction', 'construct → construction。'],
+      ['fill', 'There was a significant ___ in quality. (improve)', 'improvement', 'improve → improvement。'],
+      ['choose', 'Prices rose suddenly. 改写为：', ['There was a suddenly rise in prices.', 'There was a sudden rise in prices.', 'Prices had sudden.'], 1, '名词前用形容词 sudden。'],
+      ['choose', '哪一句最适合雅思口语？', ['The utilisation of buses is frequent for me.', 'I take the bus most days.', 'My transportation is conducted by bus.'], 1, '口语要自然。'],
+      ['order', 'The rapid growth of the city caused problems.', '城市的快速发展带来了问题。'],
+    ],
+    speak: '先用口语说一件事，再用一句正式的话总结它。',
+  },
+  {
+    id: 's4-04', t: '一个段落怎么写', en: 'Point, Explain, Example, Link', goal: '写出有论点、有展开的段落', min: 15,
+    say: ['One major benefit of public transport is that it reduces traffic.|公共交通的一大好处是减少拥堵。', 'This is because one bus can carry as many people as forty cars.|这是因为一辆公交能载的人相当于四十辆小汽车。', 'In many large cities, for instance, trains move millions of people a day.|例如在许多大城市，轨道交通每天运送数百万人。', 'As a result, roads are less crowded and the air is cleaner.|因此，道路不那么拥挤，空气也更干净。'],
+    talk: { scene: '你问老师为什么作文总是 5.5。', lines: [
+      "A|I have lots of ideas in my essay. Why is my score so low?|我的作文里有很多观点，为什么分数这么低？", "B|That's the problem. You have six ideas and you don't explain any of them.|问题就在这儿。你有六个观点，却一个都没解释。", 'A|So fewer ideas would be better?|所以观点少一点更好？', 'B|Yes. One clear idea per paragraph, and then ask yourself why and how.|对。每段一个清楚的观点，然后问自己为什么、怎么样。', 'A|And then an example?|然后举例？', 'B|Exactly. Point, explanation, example, and a link back to the question.|没错。论点、解释、例子，再扣回题目。'] },
+    gram: { t: 'PEEL 结构', p: ['P 论点：一句话说清本段观点。', 'E 解释：为什么？怎么会这样？至少写一到两句，这里最值分。', 'E 例子：具体的情况、人群或场景。不要编造数据。', 'L 扣题：结果是什么，和题目有什么关系。', '连接要看逻辑，不要每句都用 Moreover、Furthermore 开头。用 this, such, these problems 指代前文更自然。'],
+      ex: ['This means that children have less time to play.|这意味着孩子玩耍的时间更少。', 'Such problems are difficult to solve.|这类问题很难解决。'], warn: '考官不认识「一项哈佛大学研究表明」。编造研究不加分，具体的生活场景更有说服力。' },
+    words: ['benefit', 'reduce', 'transport', 'crowded', 'paragraph', 'argument', 'evidence', 'major', 'instance', 'explanation', 'clear'],
+    quiz: [
+      ['choose', '段落第一句应该是：', ['一个例子', '本段的论点', '一个数据'], 1, '先亮观点。'],
+      ['choose', '下面哪句是在「解释」？', ['Parks are good.', 'This is because people need somewhere quiet to relax.', 'For example, Hyde Park is large.'], 1, 'This is because… 在解释原因。'],
+      ['choose', '5.5 分作文最常见的问题是：', ['观点太少', '观点多却没展开', '字写得不好看'], 1, '充分展开是 6 分以上的关键。'],
+      ['fill', '___ means that fewer people drive.', 'This', '用 This 指代前一句，衔接自然。'],
+      ['order', 'As a result, roads are less crowded.', '因此，道路不那么拥挤。'],
+    ],
+    speak: '口头说一个 PEEL 段落：孩子应不应该学一门乐器？',
+  },
+  {
+    id: 's4-05', t: '看图说话：数据语言', en: 'Overall, it is clear that…', goal: '概括图表，写出 Task 1 的总览句', min: 14,
+    say: ['The chart shows how people travelled to work in 2020.|该图展示了 2020 年人们的通勤方式。', 'Overall, it is clear that driving was the most popular choice.|总体来看，开车显然是最受欢迎的选择。', 'Just over half of them drove, while only five per cent cycled.|略多于一半的人开车，而只有百分之五的人骑车。', 'The figure for trains was twice as high as that for buses.|火车的数字是公交的两倍。'],
+    talk: { scene: '老师带你看第一张柱状图。', lines: [
+      'A|What should I write first?|我应该先写什么？', "B|Say what the chart shows, but not in the same words as the question.|说这张图展示了什么，但别照抄题目。", 'A|And then all the numbers?|然后写所有的数字？', "B|No! First, the overall picture. What is the biggest difference?|不！先写整体。最大的差别是什么？", "A|Most people drive, and almost nobody cycles.|大多数人开车，几乎没人骑车。", "B|That's your overview. Now support it with a few key numbers.|这就是总览。现在用几个关键数字支撑它。"] },
+    gram: { t: 'Task 1 的四块', p: ['第一段：改写题目，说明图表内容。', '第二段：总览 Overall…，写最明显的一两个特征，不写具体数字。没有总览很难上 6 分。', '第三、四段：分组写细节，挑重点数据，做比较。', '占比：just over half, roughly a third, the vast majority, a small minority。', '比较：twice as high as, compared with, while, whereas。'],
+      ex: ['Roughly a third of them walked.|大约三分之一的人步行。', 'Sales rose, whereas costs fell.|销售上升，而成本下降。'], warn: 'Task 1 只描述，不解释原因，也不发表看法。「因为天气好」这类猜测不要写。' },
+    words: ['overall', 'chart', 'percentage', 'roughly', 'majority', 'whereas', 'compare', 'popular', 'proportion', 'trend', 'figure'],
+    quiz: [
+      ['choose', '总览段应该：', ['列出所有数字', '写最明显的整体特征', '解释原因'], 1, '总览看大局，不写细节。'],
+      ['choose', '52% 可以写成：', ['just under half', 'just over half', 'a third'], 1, 'just over 是略多于。'],
+      ['fill', 'Men preferred tea, ___ women preferred coffee. (而)', ['while', 'whereas'], 'while 和 whereas 都对。'],
+      ['choose', 'Task 1 里不该出现的是：', ['Overall, sales increased.', 'I think people should drive less.', 'The figure fell to 20.'], 1, '不发表个人意见。'],
+      ['order', 'Overall, it is clear that driving was the most popular choice.', '总体来看，开车显然是最受欢迎的选择。'],
+    ],
+    speak: '描述你手机上的「屏幕使用时间」图：先说总体，再说最高和最低。',
+  },
+  {
+    id: 's4-06', t: '留有余地：别把话说死', en: 'It tends to be…', goal: '用模糊语和平衡句让论证更可信', min: 12,
+    say: ['Young people tend to spend more time online.|年轻人往往花更多时间上网。', 'This may lead to health problems.|这可能会导致健康问题。', 'While it is true that cars are useful, they also cause pollution.|虽然汽车确实有用，但也造成污染。', 'To some extent, I agree with this view.|在某种程度上，我同意这个观点。'],
+    talk: { scene: '辩论赛前的准备。', lines: [
+      "A|My first line is: 'Video games make all children violent.'|我的第一句是：「电子游戏让所有孩子变暴力。」", 'B|All children? Somebody will destroy that in two seconds.|所有孩子？别人两秒就能驳倒。', 'A|OK, how about: some games may affect some children?|好吧，那「有些游戏可能影响一些孩子」？', "B|Much better. And mention the other side before they do.|好多了。还要在对方之前先提到反面。", "A|'While games can be educational, they may also…'|「虽然游戏可以有教育意义，但也可能……」", "B|Now you sound like someone I'd trust.|现在你听起来很可信。"] },
+    gram: { t: '降低绝对程度', p: ['频率和倾向：tend to, often, generally, in many cases。', '可能性：may, might, could, is likely to。', '范围：some, many, the majority of。少用 all, always, never, everyone。', '平衡句：While it is true that A, B。重点在后半句。', 'T/F/NG 题里，all, only, always 这些绝对词常常是陷阱。'],
+      ex: ['Prices are likely to rise.|价格很可能上涨。', 'In many cases, the cause is unknown.|在许多情况下，原因不明。'], warn: '留余地不等于没立场。观点题里你的立场必须从头到尾一致、清楚。' },
+    words: ['extent', 'likely', 'generally', 'majority', 'violent', 'trust', 'view', 'affect', 'mention', 'tend', 'balance'],
+    quiz: [
+      ['choose', '最适合学术写作的是：', ['Everyone hates exams.', 'Many students find exams stressful.', 'Exams are always terrible.'], 1, '避免绝对化。'],
+      ['fill', 'Children ___ to copy their parents. (往往)', 'tend', 'tend to do。'],
+      ['choose', 'While A, B 句型中，作者更强调：', ['A', 'B', '两者一样'], 1, '主句 B 是重点。'],
+      ['choose', '原文说 most birds can fly，题目说 All birds can fly。答案是：', ['True', 'False', 'Not Given'], 1, 'most 说明不是全部，与 all 矛盾。'],
+      ['order', 'This may lead to health problems.', '这可能会导致健康问题。'],
+    ],
+    speak: '把「手机对孩子不好」说得更有余地、更可信，说三句。',
+  },
+  {
+    id: 's4-07', t: '听力里的路标和陷阱', en: 'Actually, make that six', goal: '抓住改口、转折，准确记数字和拼写', min: 14,
+    say: ["It starts at five. Sorry, no, half past five.|五点开始。抱歉，不对，是五点半。", "I was going to take the bus, but in the end I walked.|我本来要坐公交，但最后走路去了。", "That's M for mother, double E, K.|M 是 mother 的 M，两个 E，K。", 'The most important thing to remember is this.|最需要记住的是这一点。'],
+    talk: { scene: '打电话预订自行车，注意对方几次改口。', lines: [
+      "A|City Bikes, how can I help?|城市单车，有什么可以帮您？", "B|Hi, I'd like to hire two bikes for Thursday. Actually, make that three.|你好，我想周四租两辆自行车。呃，改成三辆。", "A|Three bikes. And your surname?|三辆。您贵姓？", "B|It's Meeker. M, double E, K, E, R.|Meeker。M，两个 E，K，E，R。", "A|Thanks. It's usually fifteen pounds each, but on weekdays it's only thirteen.|谢谢。通常每辆十五英镑，但工作日只要十三。", "B|Lovely. We'll be there at nine. Oh, wait, the train gets in at twenty past, so let's say nine forty.|太好了。我们九点到。哦等等，火车九点二十到，那就九点四十吧。"] },
+    gram: { t: '听到这些词，马上警觉', p: ['改口：actually, sorry, no, make that, wait, in fact。后面的才是答案。', '转折：but, however, although, unfortunately。答案多在转折之后。', '原计划落空：I was going to…, I thought about…, but…', '拼写：double E 是两个 E；A for apple 是说明哪个字母。', '数字：thirteen 重音在后，thirty 重音在前。'],
+      ex: ['It used to be free, but now it costs two pounds.|以前免费，现在要两英镑。', 'We thought about Italy, but chose Spain.|我们考虑过意大利，但选了西班牙。'], warn: '第一个听到的数字常常是诱饵。先记下，听完整句再确认。' },
+    words: ['actually', 'surname', 'hire', 'double', 'usually', 'weekday', 'unfortunately', 'thirteen', 'thirty', 'remember', 'mistake'],
+    quiz: [
+      ['listen', "It's thirty pounds.", ['£13', '£30', '£33'], 1, 'thirty 重音在前。'],
+      ['listen', "Let's meet at six. No, sorry, half past six.", ['6:00', '6:30', '7:00'], 1, '改口之后的才算。'],
+      ['listen', "My name is Lee. L, double E.", ['Le', 'Lee', 'Leel'], 1, 'double E 是两个 E。'],
+      ['choose', '听到 I was going to fly, but… 说明：', ['说话人坐了飞机', '说话人没坐飞机', '说话人是飞行员'], 1, '原计划没实现。'],
+      ['fill', 'I thought about the blue one, ___ I chose red.', 'but', '转折后面才是最终选择。'],
+    ],
+    speak: '自己编一段电话：报名字拼写、报数字，并故意改口一次。',
+  },
+  {
+    id: 's4-08', t: '把短答案说长', en: 'Answer, Reason, Example', goal: '口语 Part 1 每题说三到四句', min: 12,
+    say: ["Yes, definitely. I've always loved cooking.|当然，我一直很喜欢做饭。", "I suppose it's because it helps me relax.|我想是因为它能让我放松。", 'Just last week, I made dumplings for my neighbours.|就在上周，我给邻居们包了饺子。', "Not really, to be honest.|说实话，不太喜欢。"],
+    talk: { scene: '模拟口语考试 Part 1。', lines: [
+      'A|Do you enjoy cooking?|你喜欢做饭吗？', "B|Yes, definitely. I suppose it's because it helps me relax after work.|当然喜欢。我想是因为下班后能让我放松。", 'A|What do you usually cook?|你通常做什么？', "B|Mostly simple things, like noodles. But just last week I made dumplings for my neighbours.|大多是简单的，比如面条。不过上周我给邻居们包了饺子。", 'A|Who taught you to cook?|谁教你做饭的？', "B|My grandmother, actually. I used to stand on a chair and watch her.|其实是我奶奶。我小时候常站在椅子上看她做。"] },
+    gram: { t: 'ARE 扩展法和 used to', p: ['A 回答：直接表态。Yes, definitely. / Not really, to be honest. / It depends.', 'R 理由：I suppose it\'s because… / mainly because…', 'E 例子：For example… / Just last week… / When I was a child…', 'used to + 原形：过去常常、现在不了。I used to live by the sea.', '三到四句就停，等考官问下一题。背稿子很容易被听出来。'],
+      ex: ['I used to hate vegetables.|我以前讨厌蔬菜。', "It depends on my mood.|看我心情。"], warn: '不会答时不要沉默：That\'s an interesting question. I\'ve never really thought about it, but I guess… 给自己三秒。' },
+    words: ['definitely', 'suppose', 'honest', 'relax', 'mostly', 'neighbour', 'mood', 'guess', 'cook', 'childhood', 'mainly'],
+    quiz: [
+      ['choose', 'Do you like music? 最好的回答：', ['Yes.', 'Yes, I do. Especially jazz, because it helps me focus.', 'Music is a kind of art with a long history.'], 1, '表态 + 理由，自然不背书。'],
+      ['fill', 'I ___ to play basketball, but I stopped. (过去常常)', 'used', 'used to + 原形。'],
+      ['choose', '争取思考时间，可以说：', ["I don't know.", "I've never really thought about it, but I guess…", '……（沉默）'], 1, '自然地拖延，是流利度的一部分。'],
+      ['order', "I suppose it's because it helps me relax.", '我想是因为它能让我放松。'],
+      ['choose', 'Part 1 每题大约说：', ['一个词', '三到四句', '两分钟'], 1, '两分钟是 Part 2。'],
+    ],
+    speak: '用 ARE 回答：Do you like your hometown? Do you often read? What do you do at weekends?',
+  },
+  {
+    id: 's4-09', t: '两分钟讲一件事', en: "I'd like to talk about…", goal: '用一分钟准备，连续说满两分钟', min: 15,
+    say: ["I'd like to talk about a trip I took last year.|我想说说去年的一次旅行。", 'It all started when my friend called me.|一切从朋友给我打电话开始。', 'What I remember most is the smell of the sea.|我印象最深的是海的味道。', 'Looking back, I wish I had stayed longer.|回头看，真希望当时多待几天。'],
+    talk: { scene: '练习伙伴帮你整理思路。', lines: [
+      "A|I ran out of things to say after thirty seconds.|我说了三十秒就没话了。", "B|What was your topic?|你的题目是什么？", "A|A trip I enjoyed. I said where, when and who.|一次愉快的旅行。我说了地点、时间和同伴。", "B|Those are facts. Now tell me a moment. What did you see, hear, feel?|那些是事实。现在讲一个瞬间。你看到、听到、感受到什么？", "A|Well, on the last night, the power went out, and we sat on the beach and counted stars.|嗯，最后一晚停电了，我们坐在沙滩上数星星。", 'B|See? That one moment is a whole minute.|看到没？这一个瞬间就能讲一分钟。'] },
+    gram: { t: 'Part 2 的时间线', p: ['开头 15 秒：I\'d like to talk about… 直接点题。', '背景 30 秒：什么时候、和谁、为什么去。用 was / were + ing。', '一个瞬间 50 秒：看到什么、听到什么、谁说了什么。细节让你不缺话。', '感受 25 秒：What I remember most is… / Looking back, I…', 'wish + had done：对过去的遗憾。I wish I had taken more photos.'],
+      ex: ['I wish I had listened to her.|我真希望当初听了她的话。', 'It turned out to be the best day of the year.|结果那成了一年里最棒的一天。'], warn: '准备的一分钟只记关键词，不写句子。四个词足够：背景、瞬间、对话、感受。' },
+    words: ['topic', 'moment', 'remember', 'trip', 'beach', 'feeling', 'detail', 'star', 'memorable', 'unexpected', 'eventually'],
+    quiz: [
+      ['choose', '准备时间里应该：', ['写完整的句子', '记几个关键词', '背模板'], 1, '一分钟写不完句子，写了也会变成念稿。'],
+      ['choose', '最能帮你说满两分钟的是：', ['更多形容词', '一个具体的瞬间', '说慢一点'], 1, '细节越具体，话越多。'],
+      ['fill', 'I wish I had ___ more photos. (take)', 'taken', 'had + 过去分词。'],
+      ['order', 'What I remember most is the smell of the sea.', '我印象最深的是海的味道。'],
+      ['choose', '考官在两分钟时打断你，说明：', ['你说得不好', '时间到了，很正常', '你跑题了'], 1, '被打断是正常流程。'],
+    ],
+    speak: '题目：描述一顿难忘的饭。准备 1 分钟，说 2 分钟，录下来听一遍。',
+  },
+  {
+    id: 's4-10', t: '如果当时……', en: 'If I had known…', goal: '谈过去的假设，讨论原因和责任', min: 13,
+    say: ["If I had known, I would have called you.|如果我早知道，就会给你打电话了。", "They should have checked the weather.|他们本该查一下天气。", 'It could have been much worse.|本来可能会糟得多。', 'If people had acted earlier, the problem would be smaller today.|如果人们早点行动，今天问题就不会这么大。'],
+    talk: { scene: '项目失败后的复盘会。', lines: [
+      'A|So, what went wrong?|所以，问题出在哪儿？', "B|We should have tested it with real users first.|我们本该先找真实用户测试。", "A|If we had done that, would we have met the deadline?|如果那样做了，我们能赶上截止日期吗？", "B|Probably not, but we wouldn't have lost the customer.|大概赶不上，但不会失去客户。", 'A|Fair enough. It could have been worse, I suppose.|有道理。我想本来还可能更糟。', 'B|True. And next time, we will know better.|是啊，下次我们就有经验了。'] },
+    gram: { t: '第三条件句和 should have', p: ['与过去事实相反：If + had done, would have done。', 'should have done：本该做却没做。', 'could have done：本来有可能。', '混合：过去的条件，现在的结果。If I had studied law, I would be a lawyer now.', '口语里 would have 读成 /ˈwʊdəv/，别听成 would of。'],
+      ex: ["You shouldn't have told him.|你不该告诉他的。", "If we had left earlier, we wouldn't have missed it.|要是早点走就不会错过了。"], warn: '这一句型在 Part 3 和 Task 2 用一次就够亮眼。用错不如不用，先把它说顺。' },
+    words: ['deadline', 'blame', 'regret', 'avoid', 'failure', 'responsibility', 'early', 'act', 'worse', 'lawyer', 'consequence'],
+    quiz: [
+      ['fill', 'If I had ___, I would have helped. (know)', 'known', 'had + 过去分词。'],
+      ['choose', 'You should have called me. 说明：', ['你打了电话', '你没打电话', '你将要打电话'], 1, '本该做而没做。'],
+      ['choose', '选对的一项：', ['If I would have known, I had come.', 'If I had known, I would have come.', 'If I knew, I would have come yesterday did.'], 1, 'if 用 had done，主句用 would have done。'],
+      ['order', 'It could have been much worse.', '本来可能会糟得多。'],
+      ['fill', 'If she had studied medicine, she would ___ a doctor now. (be)', 'be', '结果在现在，用 would + 原形。'],
+    ],
+    speak: '说一件让你后悔的小事：发生了什么，你本该怎么做，如果那样会怎样。',
+  },
+];

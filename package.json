@@ -1,0 +1,12 @@
+{
+  "name": "four-lines-english",
+  "version": "1.0.0",
+  "private": true,
+  "description": "四线格英语：从零基础到雅思和流利口语的学习网站",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "check": "node tools/check-content.mjs"
+  }
+}

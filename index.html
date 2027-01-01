@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>四线格英语：从零基础到雅思，到流利开口</title>
+<meta name="description" content="给零基础中文学习者的英语网站。字母发音、64 节课、7000 多个带图单词、分级阅读、口语跟读和雅思模拟，不用注册。">
+<meta name="theme-color" content="#e4efe6">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="assets/fonts/andika-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/wenkai-title.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div id="app"><p class="empty">正在打开……</p></div>
+<noscript><p class="empty">这个网站需要 JavaScript。请在浏览器设置里打开它，再刷新页面。</p></noscript>
+<script>
+// 用文件方式双击打开时，浏览器会拦截模块加载，这里给出明确的做法
+if (location.protocol === 'file:') document.getElementById('app').innerHTML = '<div class="empty"><h1>请用启动脚本打开</h1><p>直接双击网页文件，浏览器会拦截声音和课程。请在这个文件夹里运行 <b>npm start</b>，然后访问 http://localhost:5173</p></div>';
+</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+词库、插图、单词录音和例句录音（data/words*、media/atlas）
+Word Atlas contributors, https://github.com/designfuchen/word-atlas
+许可：Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+改动：按词频重新排序，拆分成小文件，补充基础词，把冒犯性和罕见词条标为不主动推荐。

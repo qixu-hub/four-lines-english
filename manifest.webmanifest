@@ -1,0 +1,1 @@
+{ "name": "四线格英语", "short_name": "四线格英语", "lang": "zh-CN", "start_url": "./", "display": "standalone", "background_color": "#e4efe6", "theme_color": "#e4efe6", "icons": [{ "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }] }
